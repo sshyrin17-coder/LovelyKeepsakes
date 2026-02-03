@@ -1,0 +1,83 @@
+/* Importing elegant fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Quicksand:wght@300;400&display=swap');
+
+body {
+    background-color: #fff9fb; /* Soft pink-white */
+    color: #8b5e61; /* Dusty rose text */
+    font-family: 'Quicksand', sans-serif;
+    text-align: center;
+    padding: 20px;
+    background-image: radial-gradient(#f7d1d7 0.5px, transparent 0.5px);
+    background-size: 20px 20px;
+}
+
+.coquette-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #d4a5ab;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.subtitle { font-style: italic; margin-bottom: 30px; opacity: 0.8; }
+
+.soft-panel {
+    background: white;
+    border: 1px solid #f2d5d9;
+    padding: 25px;
+    border-radius: 30px;
+    max-width: 400px;
+    margin: 0 auto 40px auto;
+    box-shadow: 0 10px 20px rgba(212, 165, 171, 0.1);
+}
+
+input {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    padding: 10px;
+    border: 1px solid #f2d5d9;
+    border-radius: 15px;
+    outline: none;
+}
+
+#capsuleGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    border: 1px solid #f2d5d9;
+    padding: 20px;
+    border-radius: 20px;
+    width: 220px;
+    transition: transform 0.3s;
+}
+
+.card:hover { transform: translateY(-5px); }
+
+.locked { 
+    background: #fdf2f4; 
+    border-style: dashed; 
+    opacity: 0.7; 
+}
+
+.unlocked { border-top: 8px solid #d4a5ab; }
+
+button {
+    background: #d4a5ab;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Playfair Display', serif;
+    margin: 5px;
+}
+
+button:hover { background: #c28d94; }
+
+.btn-delete { background: #eecad5; color: #8b5e61; font-size: 0.8rem; }
