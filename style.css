@@ -1,46 +1,69 @@
-/* Importing elegant fonts */
+/* 🎀 L'Écrin de Mémoires - Combined Aesthetic Stylesheet 🎀 */
+
+/* Importing elegant, student-friendly fonts */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Quicksand:wght@300;400&display=swap');
 
 body {
-    background-color: #fff9fb; /* Soft pink-white */
-    color: #8b5e61; /* Dusty rose text */
+    background-color: #fff9fb; /* Soft pink-white base */
+    color: #8b5e61; /* Dusty rose text color */
     font-family: 'Quicksand', sans-serif;
     text-align: center;
     padding: 20px;
+    /* Subtle coquette polka dot background */
     background-image: radial-gradient(#f7d1d7 0.5px, transparent 0.5px);
     background-size: 20px 20px;
 }
 
+/* Header & Titles */
 .coquette-title {
     font-family: 'Playfair Display', serif;
     font-style: italic;
     color: #d4a5ab;
-    font-size: 3rem;
-    margin-bottom: 10px;
+    font-size: 2.8rem;
+    margin-bottom: 5px;
 }
 
-.subtitle { font-style: italic; margin-bottom: 30px; opacity: 0.8; }
+.subtitle {
+    font-style: italic;
+    margin-bottom: 30px;
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
 
+.ribbon-banner {
+    font-size: 2rem;
+    margin-top: 10px;
+}
+
+/* Form Panel (Step 3 Requirement) */
 .soft-panel {
     background: white;
     border: 1px solid #f2d5d9;
     padding: 25px;
     border-radius: 30px;
-    max-width: 400px;
+    max-width: 380px;
     margin: 0 auto 40px auto;
-    box-shadow: 0 10px 20px rgba(212, 165, 171, 0.1);
+    box-shadow: 0 10px 20px rgba(212, 165, 171, 0.15);
 }
 
-input {
+.soft-panel h3 {
+    margin-top: 0;
+    font-family: 'Playfair Display', serif;
+}
+
+input, select {
     display: block;
-    width: 80%;
-    margin: 10px auto;
+    width: 85%;
+    margin: 12px auto;
     padding: 10px;
     border: 1px solid #f2d5d9;
     border-radius: 15px;
     outline: none;
+    font-family: 'Quicksand', sans-serif;
+    color: #8b5e61;
 }
 
+/* Capsule Display Grid (Step 4 Requirement) */
 #capsuleGrid {
     display: flex;
     flex-wrap: wrap;
@@ -48,36 +71,77 @@ input {
     justify-content: center;
 }
 
+/* Individual Capsule Cards */
 .card {
     background: white;
     border: 1px solid #f2d5d9;
     padding: 20px;
     border-radius: 20px;
     width: 220px;
-    transition: transform 0.3s;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
 }
 
-.card:hover { transform: translateY(-5px); }
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(212, 165, 171, 0.3);
+}
 
+/* Category Table Integration Styling */
+.category-tag {
+    font-size: 0.75rem;
+    background: #fdf2f4;
+    color: #d4a5ab;
+    padding: 4px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 12px;
+    font-weight: bold;
+    border: 1px solid #fce4e8;
+}
+
+/* Status Styling (Locked vs Unlocked Logic) */
 .locked { 
     background: #fdf2f4; 
     border-style: dashed; 
     opacity: 0.7; 
 }
 
-.unlocked { border-top: 8px solid #d4a5ab; }
+.unlocked { 
+    border-top: 8px solid #d4a5ab; 
+}
 
+/* Buttons (CRUD Operations) */
 button {
     background: #d4a5ab;
     color: white;
     border: none;
-    padding: 10px 20px;
+    padding: 10px 18px;
     border-radius: 20px;
     cursor: pointer;
     font-family: 'Playfair Display', serif;
     margin: 5px;
+    transition: 0.3s;
 }
 
-button:hover { background: #c28d94; }
+button:hover {
+    background: #c28d94;
+}
 
-.btn-delete { background: #eecad5; color: #8b5e61; font-size: 0.8rem; }
+.actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.btn-delete {
+    background: #eecad5;
+    color: #8b5e61;
+    font-size: 0.8rem;
+}
+
+.btn-delete:hover {
+    background: #8b5e61;
+    color: white;
+}
